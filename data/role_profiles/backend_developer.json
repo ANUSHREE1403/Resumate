@@ -1,0 +1,52 @@
+{
+  "role_name": "Backend Developer",
+  "description": "ATS profile for Backend Developer / Server-Side Developer roles",
+  "required_skills": [
+    "Backend Development",
+    "API Development",
+    "Database Design",
+    "Server Management",
+    "System Architecture"
+  ],
+  "required_keywords": [
+    "backend",
+    "server-side",
+    "api",
+    "rest",
+    "graphql",
+    "database",
+    "sql",
+    "nosql",
+    "mongodb",
+    "postgresql",
+    "mysql",
+    "node.js",
+    "python",
+    "java",
+    "spring",
+    "django",
+    "flask",
+    "express",
+    "microservices",
+    "docker",
+    "kubernetes",
+    "aws",
+    "azure",
+    "gcp",
+    "authentication",
+    "authorization",
+    "security"
+  ],
+  "section_weights": {
+    "skills": 0.25,
+    "experience": 0.35,
+    "education": 0.10,
+    "projects": 0.25,
+    "formatting": 0.05
+  },
+  "preferred_qualifications": [
+    "Experience with cloud platforms",
+    "Knowledge of microservices architecture",
+    "Understanding of security best practices"
+  ]
+}

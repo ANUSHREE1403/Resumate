@@ -1,0 +1,49 @@
+{
+  "role_name": "Cybersecurity Analyst",
+  "description": "ATS profile for Cybersecurity Analyst / Information Security roles",
+  "required_skills": [
+    "Network Security",
+    "Vulnerability Assessment",
+    "Security Monitoring",
+    "Incident Response",
+    "Risk Management"
+  ],
+  "required_keywords": [
+    "cybersecurity",
+    "information security",
+    "network security",
+    "vulnerability assessment",
+    "penetration testing",
+    "ethical hacking",
+    "security monitoring",
+    "siem",
+    "splunk",
+    "incident response",
+    "threat detection",
+    "risk management",
+    "compliance",
+    "gdpr",
+    "hipaa",
+    "pci-dss",
+    "firewall",
+    "ids",
+    "ips",
+    "encryption",
+    "authentication",
+    "access control",
+    "security policies",
+    "security audits"
+  ],
+  "section_weights": {
+    "skills": 0.30,
+    "experience": 0.35,
+    "education": 0.15,
+    "projects": 0.15,
+    "formatting": 0.05
+  },
+  "preferred_qualifications": [
+    "Security certifications (CISSP, CEH, Security+)",
+    "Experience with security tools and SIEM platforms",
+    "Understanding of compliance frameworks"
+  ]
+}

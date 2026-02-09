@@ -1,0 +1,49 @@
+{
+  "role_name": "Sales Representative",
+  "description": "ATS profile for Sales Representative / Account Executive roles",
+  "required_skills": [
+    "Customer Relationship Management",
+    "Sales Process",
+    "Negotiation",
+    "Communication",
+    "Lead Generation"
+  ],
+  "required_keywords": [
+    "sales",
+    "customer relationship",
+    "crm",
+    "salesforce",
+    "hubspot",
+    "lead generation",
+    "prospecting",
+    "cold calling",
+    "negotiation",
+    "closing",
+    "quota",
+    "revenue",
+    "sales cycle",
+    "account management",
+    "client relations",
+    "b2b",
+    "b2c",
+    "upselling",
+    "cross-selling",
+    "pipeline management",
+    "sales forecasting",
+    "presentation skills",
+    "communication",
+    "relationship building"
+  ],
+  "section_weights": {
+    "skills": 0.20,
+    "experience": 0.45,
+    "education": 0.10,
+    "projects": 0.10,
+    "formatting": 0.15
+  },
+  "preferred_qualifications": [
+    "Proven track record of meeting/exceeding sales quotas",
+    "Experience with CRM systems",
+    "Strong communication and presentation skills"
+  ]
+}

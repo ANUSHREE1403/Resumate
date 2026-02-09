@@ -1,0 +1,53 @@
+{
+  "role_name": "DevOps Engineer",
+  "description": "ATS profile for DevOps Engineer / Site Reliability Engineer roles",
+  "required_skills": [
+    "CI/CD",
+    "Cloud Platforms",
+    "Containerization",
+    "Infrastructure as Code",
+    "Monitoring",
+    "Automation"
+  ],
+  "required_keywords": [
+    "devops",
+    "ci/cd",
+    "jenkins",
+    "gitlab ci",
+    "github actions",
+    "docker",
+    "kubernetes",
+    "containerization",
+    "aws",
+    "azure",
+    "gcp",
+    "terraform",
+    "ansible",
+    "chef",
+    "puppet",
+    "infrastructure as code",
+    "monitoring",
+    "prometheus",
+    "grafana",
+    "elk stack",
+    "linux",
+    "bash",
+    "python",
+    "automation",
+    "deployment",
+    "scalability",
+    "reliability"
+  ],
+  "section_weights": {
+    "skills": 0.30,
+    "experience": 0.35,
+    "education": 0.10,
+    "projects": 0.15,
+    "formatting": 0.10
+  },
+  "preferred_qualifications": [
+    "Certifications (AWS, Azure, GCP)",
+    "Experience with large-scale systems",
+    "Strong scripting and automation skills"
+  ]
+}

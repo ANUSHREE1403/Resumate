@@ -1,0 +1,47 @@
+{
+  "role_name": "Frontend Developer",
+  "description": "ATS profile for Frontend Developer / UI Developer roles",
+  "required_skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Responsive Design",
+    "UI/UX",
+    "Web Development"
+  ],
+  "required_keywords": [
+    "html",
+    "css",
+    "javascript",
+    "react",
+    "vue",
+    "angular",
+    "typescript",
+    "responsive design",
+    "ui/ux",
+    "frontend",
+    "web development",
+    "dom",
+    "ajax",
+    "rest api",
+    "npm",
+    "webpack",
+    "sass",
+    "less",
+    "bootstrap",
+    "tailwind"
+  ],
+  "section_weights": {
+    "skills": 0.30,
+    "experience": 0.30,
+    "education": 0.10,
+    "projects": 0.25,
+    "formatting": 0.05
+  },
+  "preferred_qualifications": [
+    "Portfolio showcasing UI/UX skills",
+    "Experience with modern JavaScript frameworks",
+    "Understanding of design principles"
+  ]
+}

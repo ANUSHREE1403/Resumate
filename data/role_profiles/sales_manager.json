@@ -1,0 +1,47 @@
+{
+  "role_name": "Sales Manager",
+  "description": "ATS profile for Sales Manager / Sales Director roles",
+  "required_skills": [
+    "Sales Management",
+    "Team Leadership",
+    "Sales Strategy",
+    "Revenue Growth",
+    "Performance Management"
+  ],
+  "required_keywords": [
+    "sales management",
+    "team leadership",
+    "sales strategy",
+    "revenue growth",
+    "sales team",
+    "quota management",
+    "sales forecasting",
+    "pipeline management",
+    "coaching",
+    "mentoring",
+    "performance management",
+    "kpi",
+    "sales metrics",
+    "territory management",
+    "account management",
+    "crm",
+    "salesforce",
+    "budget management",
+    "strategic planning",
+    "business development",
+    "client relations",
+    "negotiation"
+  ],
+  "section_weights": {
+    "skills": 0.15,
+    "experience": 0.50,
+    "education": 0.10,
+    "projects": 0.10,
+    "formatting": 0.15
+  },
+  "preferred_qualifications": [
+    "5+ years of sales experience with management responsibilities",
+    "Proven track record of team performance",
+    "Experience with sales analytics and reporting"
+  ]
+}

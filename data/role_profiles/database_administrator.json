@@ -1,0 +1,49 @@
+{
+  "role_name": "Database Administrator",
+  "description": "ATS profile for Database Administrator / DBA roles",
+  "required_skills": [
+    "Database Management",
+    "SQL",
+    "Performance Tuning",
+    "Backup & Recovery",
+    "Database Design"
+  ],
+  "required_keywords": [
+    "database administration",
+    "dba",
+    "sql",
+    "mysql",
+    "postgresql",
+    "oracle",
+    "sql server",
+    "mongodb",
+    "nosql",
+    "database design",
+    "performance tuning",
+    "query optimization",
+    "backup",
+    "recovery",
+    "disaster recovery",
+    "data modeling",
+    "etl",
+    "data warehousing",
+    "indexing",
+    "replication",
+    "high availability",
+    "database security",
+    "monitoring",
+    "troubleshooting"
+  ],
+  "section_weights": {
+    "skills": 0.30,
+    "experience": 0.35,
+    "education": 0.15,
+    "projects": 0.15,
+    "formatting": 0.05
+  },
+  "preferred_qualifications": [
+    "Database certifications (Oracle, Microsoft SQL Server)",
+    "Experience with large-scale database systems",
+    "Strong SQL and scripting skills"
+  ]
+}

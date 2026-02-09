@@ -1,0 +1,47 @@
+{
+  "role_name": "Data Analyst",
+  "description": "ATS profile for Data Analyst / Business Analyst roles",
+  "required_skills": [
+    "Data Analysis",
+    "SQL",
+    "Excel",
+    "Data Visualization",
+    "Reporting"
+  ],
+  "required_keywords": [
+    "data analysis",
+    "sql",
+    "excel",
+    "data visualization",
+    "tableau",
+    "power bi",
+    "python",
+    "r",
+    "pandas",
+    "numpy",
+    "statistics",
+    "reporting",
+    "dashboard",
+    "data cleaning",
+    "etl",
+    "data mining",
+    "business intelligence",
+    "kpi",
+    "metrics",
+    "trend analysis",
+    "forecasting",
+    "data modeling"
+  ],
+  "section_weights": {
+    "skills": 0.25,
+    "experience": 0.35,
+    "education": 0.15,
+    "projects": 0.20,
+    "formatting": 0.05
+  },
+  "preferred_qualifications": [
+    "Experience with BI tools (Tableau, Power BI)",
+    "Strong SQL and Excel skills",
+    "Analytical and problem-solving mindset"
+  ]
+}

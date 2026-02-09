@@ -1,0 +1,43 @@
+{
+  "role_name": "Machine Learning Engineer",
+  "description": "ATS profile for Machine Learning Engineer roles",
+  "required_skills": [
+    "Python",
+    "TensorFlow",
+    "PyTorch",
+    "MLOps",
+    "Model Deployment",
+    "Docker",
+    "Kubernetes",
+    "Cloud Platforms"
+  ],
+  "required_keywords": [
+    "python",
+    "tensorflow",
+    "pytorch",
+    "machine learning",
+    "deep learning",
+    "mlops",
+    "model deployment",
+    "docker",
+    "kubernetes",
+    "aws",
+    "gcp",
+    "azure",
+    "ci/cd",
+    "model serving",
+    "feature store"
+  ],
+  "section_weights": {
+    "skills": 0.25,
+    "experience": 0.40,
+    "education": 0.10,
+    "projects": 0.20,
+    "formatting": 0.05
+  },
+  "preferred_qualifications": [
+    "Experience with production ML systems",
+    "Knowledge of distributed training",
+    "Understanding of model monitoring and observability"
+  ]
+}

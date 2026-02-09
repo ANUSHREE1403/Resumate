@@ -1,0 +1,48 @@
+{
+  "role_name": "Marketing Specialist",
+  "description": "ATS profile for Marketing Specialist / Digital Marketing roles",
+  "required_skills": [
+    "Digital Marketing",
+    "Content Marketing",
+    "SEO/SEM",
+    "Social Media",
+    "Analytics"
+  ],
+  "required_keywords": [
+    "marketing",
+    "digital marketing",
+    "content marketing",
+    "seo",
+    "sem",
+    "ppc",
+    "google ads",
+    "social media marketing",
+    "email marketing",
+    "content creation",
+    "seo optimization",
+    "analytics",
+    "google analytics",
+    "marketing automation",
+    "crm",
+    "hubspot",
+    "marketo",
+    "campaign management",
+    "lead generation",
+    "conversion optimization",
+    "a/b testing",
+    "brand management",
+    "market research"
+  ],
+  "section_weights": {
+    "skills": 0.25,
+    "experience": 0.35,
+    "education": 0.15,
+    "projects": 0.20,
+    "formatting": 0.05
+  },
+  "preferred_qualifications": [
+    "Experience with marketing tools and platforms",
+    "Strong analytical and creative skills",
+    "Portfolio of successful campaigns"
+  ]
+}

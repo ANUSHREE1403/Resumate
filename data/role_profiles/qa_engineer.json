@@ -1,0 +1,50 @@
+{
+  "role_name": "QA Engineer",
+  "description": "ATS profile for QA Engineer / Test Engineer / Quality Assurance roles",
+  "required_skills": [
+    "Test Planning",
+    "Test Automation",
+    "Manual Testing",
+    "Bug Tracking",
+    "Quality Assurance"
+  ],
+  "required_keywords": [
+    "qa",
+    "quality assurance",
+    "testing",
+    "test automation",
+    "selenium",
+    "cypress",
+    "jest",
+    "pytest",
+    "junit",
+    "testng",
+    "manual testing",
+    "automated testing",
+    "test cases",
+    "test plans",
+    "bug tracking",
+    "jira",
+    "defect management",
+    "regression testing",
+    "integration testing",
+    "unit testing",
+    "api testing",
+    "performance testing",
+    "load testing",
+    "agile",
+    "scrum"
+  ],
+  "section_weights": {
+    "skills": 0.25,
+    "experience": 0.35,
+    "education": 0.15,
+    "projects": 0.20,
+    "formatting": 0.05
+  },
+  "preferred_qualifications": [
+    "ISTQB certification",
+    "Experience with test automation frameworks",
+    "Knowledge of programming for test automation"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "role_name": "Product Manager",
+  "description": "ATS profile for Product Manager / Product Owner roles",
+  "required_skills": [
+    "Product Strategy",
+    "Roadmap Planning",
+    "Stakeholder Management",
+    "Agile/Scrum",
+    "Market Analysis"
+  ],
+  "required_keywords": [
+    "product management",
+    "product strategy",
+    "roadmap",
+    "product roadmap",
+    "stakeholder management",
+    "agile",
+    "scrum",
+    "product owner",
+    "user stories",
+    "backlog",
+    "sprint planning",
+    "market research",
+    "competitive analysis",
+    "user experience",
+    "ux",
+    "product metrics",
+    "kpi",
+    "analytics",
+    "a/b testing",
+    "mvp",
+    "product launch",
+    "go-to-market",
+    "customer feedback",
+    "requirements gathering",
+    "wireframing",
+    "prototyping"
+  ],
+  "section_weights": {
+    "skills": 0.20,
+    "experience": 0.40,
+    "education": 0.15,
+    "projects": 0.20,
+    "formatting": 0.05
+  },
+  "preferred_qualifications": [
+    "Experience with product management tools (Jira, Confluence)",
+    "Technical background or understanding",
+    "Strong analytical and strategic thinking"
+  ]
+}

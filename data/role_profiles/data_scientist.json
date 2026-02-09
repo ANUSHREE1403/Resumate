@@ -1,0 +1,40 @@
+{
+  "role_name": "Data Scientist",
+  "description": "ATS profile for Data Scientist roles",
+  "required_skills": [
+    "Python",
+    "SQL",
+    "Machine Learning",
+    "Statistics",
+    "Data Analysis",
+    "Pandas",
+    "NumPy",
+    "Scikit-learn"
+  ],
+  "required_keywords": [
+    "python",
+    "sql",
+    "machine learning",
+    "data analysis",
+    "statistics",
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "feature engineering",
+    "model evaluation",
+    "data visualization",
+    "predictive modeling"
+  ],
+  "section_weights": {
+    "skills": 0.30,
+    "experience": 0.35,
+    "education": 0.15,
+    "projects": 0.15,
+    "formatting": 0.05
+  },
+  "preferred_qualifications": [
+    "Master's degree in Data Science, Statistics, or related field",
+    "Experience with deep learning frameworks",
+    "Cloud platform experience (AWS, GCP, Azure)"
+  ]
+}

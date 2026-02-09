@@ -1,0 +1,47 @@
+{
+  "role_name": "Business Development",
+  "description": "ATS profile for Business Development Representative / BDR roles",
+  "required_skills": [
+    "Lead Generation",
+    "Market Research",
+    "Partnership Development",
+    "Strategic Planning",
+    "Networking"
+  ],
+  "required_keywords": [
+    "business development",
+    "lead generation",
+    "prospecting",
+    "market research",
+    "partnership development",
+    "strategic partnerships",
+    "networking",
+    "b2b",
+    "outreach",
+    "qualification",
+    "sales development",
+    "sdr",
+    "bdr",
+    "crm",
+    "salesforce",
+    "hubspot",
+    "linkedin",
+    "cold outreach",
+    "email campaigns",
+    "market analysis",
+    "competitive analysis",
+    "relationship building"
+  ],
+  "section_weights": {
+    "skills": 0.20,
+    "experience": 0.40,
+    "education": 0.15,
+    "projects": 0.10,
+    "formatting": 0.15
+  },
+  "preferred_qualifications": [
+    "Experience with lead generation tools",
+    "Strong research and analytical skills",
+    "Excellent communication and networking abilities"
+  ]
+}

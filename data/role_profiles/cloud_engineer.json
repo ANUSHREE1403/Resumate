@@ -1,0 +1,49 @@
+{
+  "role_name": "Cloud Engineer",
+  "description": "ATS profile for Cloud Engineer / Cloud Architect roles",
+  "required_skills": [
+    "Cloud Platforms",
+    "Infrastructure",
+    "Cloud Architecture",
+    "Migration",
+    "Cost Optimization"
+  ],
+  "required_keywords": [
+    "cloud",
+    "aws",
+    "azure",
+    "gcp",
+    "google cloud",
+    "cloud architecture",
+    "cloud migration",
+    "ec2",
+    "s3",
+    "lambda",
+    "vpc",
+    "iam",
+    "terraform",
+    "cloudformation",
+    "kubernetes",
+    "docker",
+    "serverless",
+    "microservices",
+    "infrastructure as code",
+    "cloud security",
+    "cost optimization",
+    "scalability",
+    "high availability",
+    "disaster recovery"
+  ],
+  "section_weights": {
+    "skills": 0.30,
+    "experience": 0.35,
+    "education": 0.10,
+    "projects": 0.20,
+    "formatting": 0.05
+  },
+  "preferred_qualifications": [
+    "Cloud certifications (AWS, Azure, GCP)",
+    "Experience with large-scale cloud deployments",
+    "Knowledge of multi-cloud strategies"
+  ]
+}

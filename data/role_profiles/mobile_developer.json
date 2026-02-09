@@ -1,0 +1,49 @@
+{
+  "role_name": "Mobile Developer",
+  "description": "ATS profile for Mobile Developer (iOS/Android) roles",
+  "required_skills": [
+    "Mobile Development",
+    "iOS/Android",
+    "App Development",
+    "UI/UX",
+    "API Integration"
+  ],
+  "required_keywords": [
+    "mobile development",
+    "ios",
+    "android",
+    "swift",
+    "kotlin",
+    "java",
+    "react native",
+    "flutter",
+    "xamarin",
+    "mobile app",
+    "app development",
+    "ui/ux",
+    "mobile ui",
+    "api integration",
+    "rest api",
+    "app store",
+    "google play",
+    "mobile testing",
+    "responsive design",
+    "native development",
+    "cross-platform",
+    "sdk",
+    "push notifications",
+    "mobile security"
+  ],
+  "section_weights": {
+    "skills": 0.30,
+    "experience": 0.30,
+    "education": 0.10,
+    "projects": 0.25,
+    "formatting": 0.05
+  },
+  "preferred_qualifications": [
+    "Published apps on App Store or Google Play",
+    "Experience with native or cross-platform frameworks",
+    "Strong portfolio of mobile projects"
+  ]
+}

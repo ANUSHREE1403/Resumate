@@ -1,0 +1,43 @@
+{
+  "role_name": "Software Engineer",
+  "description": "ATS profile for Software Engineer / Full Stack Developer roles",
+  "required_skills": [
+    "Programming Languages",
+    "Software Development",
+    "Problem Solving",
+    "Algorithms",
+    "Data Structures",
+    "Version Control",
+    "Testing"
+  ],
+  "required_keywords": [
+    "software development",
+    "programming",
+    "algorithms",
+    "data structures",
+    "object-oriented programming",
+    "version control",
+    "git",
+    "testing",
+    "debugging",
+    "code review",
+    "agile",
+    "scrum",
+    "api",
+    "rest",
+    "database",
+    "sql"
+  ],
+  "section_weights": {
+    "skills": 0.25,
+    "experience": 0.35,
+    "education": 0.15,
+    "projects": 0.20,
+    "formatting": 0.05
+  },
+  "preferred_qualifications": [
+    "Bachelor's degree in Computer Science or related field",
+    "Experience with multiple programming languages",
+    "Portfolio of projects on GitHub"
+  ]
+}

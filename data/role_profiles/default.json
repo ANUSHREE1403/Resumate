@@ -1,0 +1,14 @@
+{
+  "role_name": "General ATS Check",
+  "description": "General ATS compatibility check without role-specific requirements",
+  "required_skills": [],
+  "required_keywords": [],
+  "section_weights": {
+    "skills": 0.25,
+    "experience": 0.30,
+    "education": 0.15,
+    "projects": 0.15,
+    "formatting": 0.15
+  },
+  "notes": "This profile checks for general ATS best practices without role-specific requirements"
+}

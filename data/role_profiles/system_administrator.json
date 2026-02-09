@@ -1,0 +1,51 @@
+{
+  "role_name": "System Administrator",
+  "description": "ATS profile for System Administrator / IT Administrator roles",
+  "required_skills": [
+    "System Administration",
+    "Network Management",
+    "Server Management",
+    "Troubleshooting",
+    "Security"
+  ],
+  "required_keywords": [
+    "system administration",
+    "sysadmin",
+    "linux",
+    "windows server",
+    "unix",
+    "network administration",
+    "server management",
+    "active directory",
+    "ldap",
+    "dns",
+    "dhcp",
+    "troubleshooting",
+    "system monitoring",
+    "backup",
+    "disaster recovery",
+    "virtualization",
+    "vmware",
+    "hyper-v",
+    "scripting",
+    "bash",
+    "powershell",
+    "python",
+    "automation",
+    "it support",
+    "help desk",
+    "ticketing system"
+  ],
+  "section_weights": {
+    "skills": 0.25,
+    "experience": 0.40,
+    "education": 0.15,
+    "projects": 0.15,
+    "formatting": 0.05
+  },
+  "preferred_qualifications": [
+    "IT certifications (CompTIA, Microsoft, Linux)",
+    "Experience with enterprise systems",
+    "Strong troubleshooting and problem-solving skills"
+  ]
+}
